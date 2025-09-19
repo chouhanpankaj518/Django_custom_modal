@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>home</title>
+  </head>
+  <body>
+    <center>
+      <table>
+        <thead>
+          <tr>
+            <th>F_name</th>
+            <th>L_name</th>
+            <th>Number</th>
+            <th>action</th>
+          </tr>
+        </thead>
+        <tbody>
+            {% for Data in data%}
+            <tr>
+            <td>{{Data.First_name}}</td>
+            <td>{{Data.Last_name}}</td>
+            <td>{{Data.number}}</td>
+            <td>
+                <a href="/edit/{{Data.id}}">
+                    <button>edit</button>
+                </a>
+                <a href="/delete_data/{{Data.id}}">
+                    <button>delete</button>
+                </a>
+            </td>
+        </tr>
+            {% endfor %}
+        </tbody>
+      </table>
+    </center>
+  </body>
+</html>
